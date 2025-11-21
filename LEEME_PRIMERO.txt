@@ -1,0 +1,115 @@
+═══════════════════════════════════════════════════════════════
+  🎯 VALIDADOR DE DISEÑO DE FUTUROS - GUÍA RÁPIDA
+═══════════════════════════════════════════════════════════════
+
+📍 UBICACIÓN DEL PROYECTO:
+   Desktop → Validador de diseño de futuros
+
+═══════════════════════════════════════════════════════════════
+  🚀 INICIO RÁPIDO (3 PASOS)
+═══════════════════════════════════════════════════════════════
+
+PASO 1: Crear archivo .env
+──────────────────────────
+   Lee el archivo: INSTRUCCIONES_ENV.txt
+   
+   Resumen rápido:
+   - Crea un archivo llamado .env en la raíz del proyecto
+   - Escribe: OPENAI_API_KEY=sk-tu-api-key-aqui
+   - Reemplaza con tu API key real de OpenAI
+
+PASO 2: Instalar dependencias
+──────────────────────────────
+   Abre la Terminal de macOS y ejecuta:
+   
+   cd ~/Desktop/"Validador de diseño de futuros"
+   npm install
+
+PASO 3: Iniciar servidor local
+───────────────────────────────
+   En la misma terminal, ejecuta:
+   
+   npm run dev
+   
+   Esto abrirá el proyecto en: http://localhost:8888
+
+═══════════════════════════════════════════════════════════════
+  📁 ESTRUCTURA DEL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+Validador de diseño de futuros/
+│
+├── 📄 index.html          ← Página principal
+├── 📄 package.json        ← Configuración del proyecto
+├── 📄 .env                ← API KEY (debes crearlo tú)
+│
+├── 📁 js/
+│   ├── app.js            ← Lógica principal
+│   ├── rules.js          ← Validación y prompts
+│   └── renderer.js       ← Mostrar resultados
+│
+├── 📁 netlify/
+│   └── functions/
+│       └── generate-scenarios.js  ← Función para OpenAI
+│
+├── 📁 components/         ← Componentes UBITS
+└── 📄 styles.css          ← Estilos personalizados
+
+═══════════════════════════════════════════════════════════════
+  📚 ARCHIVOS DE AYUDA
+═══════════════════════════════════════════════════════════════
+
+📄 LEEME_PRIMERO.txt         ← Este archivo (guía general)
+📄 INSTRUCCIONES_ENV.txt     ← Cómo crear el archivo .env
+📄 README.md                 ← Documentación técnica completa
+📄 SETUP_LOCAL.md            ← Guía de desarrollo local
+📄 DESARROLLO_LOCAL.md       ← Más detalles de desarrollo
+📄 CONFIGURACION_OPENAI.md   ← Configuración de producción
+
+═══════════════════════════════════════════════════════════════
+  ⚡ COMANDOS ÚTILES
+═══════════════════════════════════════════════════════════════
+
+npm install              → Instalar dependencias (solo una vez)
+npm run dev              → Iniciar servidor local
+npm run dev:open         → Iniciar y abrir en navegador
+npm start                → Alias para npm run dev
+
+═══════════════════════════════════════════════════════════════
+  ❓ PREGUNTAS FRECUENTES
+═══════════════════════════════════════════════════════════════
+
+❓ ¿Dónde está mi proyecto?
+   → Desktop → Validador de diseño de futuros
+
+❓ ¿Cómo creo el archivo .env?
+   → Lee: INSTRUCCIONES_ENV.txt
+
+❓ ¿Dónde obtengo mi API key de OpenAI?
+   → https://platform.openai.com/api-keys
+
+❓ ¿Cómo inicio el servidor local?
+   → Terminal → cd al proyecto → npm run dev
+
+❓ ¿En qué puerto corre el servidor local?
+   → http://localhost:8888
+
+❓ ¿Necesito hacer deploy cada vez?
+   → NO, solo para probar localmente usa: npm run dev
+
+═══════════════════════════════════════════════════════════════
+  ✅ CHECKLIST DE CONFIGURACIÓN
+═══════════════════════════════════════════════════════════════
+
+☐ Tienes Node.js instalado
+☐ Creaste el archivo .env con tu API key
+☐ Ejecutaste npm install
+☐ Puedes ejecutar npm run dev
+☐ El proyecto abre en http://localhost:8888
+
+═══════════════════════════════════════════════════════════════
+
+💡 CONSEJO: Empieza leyendo INSTRUCCIONES_ENV.txt
+
+═══════════════════════════════════════════════════════════════
+

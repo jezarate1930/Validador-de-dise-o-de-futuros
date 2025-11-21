@@ -1,0 +1,68 @@
+═══════════════════════════════════════════════════════════════
+  CÓMO CREAR EL ARCHIVO .env (SIN TERMINAL - MÉTODO FÁCIL)
+═══════════════════════════════════════════════════════════════
+
+📍 UBICACIÓN DEL PROYECTO:
+   Desktop → Validador de diseño de futuros
+
+📝 PASO 1: Crear el archivo
+
+   Opción A: En Cursor
+   ────────────────────
+   1. En el explorador de archivos (lado izquierdo), ve a la raíz del proyecto
+      (donde está index.html, package.json, etc.)
+   
+   2. Haz clic derecho en el espacio vacío → "Nuevo archivo" → ".env"
+   
+   3. Si no puedes crear un archivo que empiece con punto, crea un archivo
+      normal llamado "env" y luego renómbralo a ".env"
+
+   Opción B: En Finder (macOS)
+   ───────────────────────────
+   1. Abre Finder y ve a: Desktop → Validador de diseño de futuros
+   
+   2. Presiona Cmd + Shift + . (punto) para ver archivos ocultos
+   
+   3. Crea un nuevo documento de texto y nómbralo: .env
+   
+   4. Asegúrate de que NO tenga extensión .txt
+
+📝 PASO 2: Escribir en el archivo
+
+   Abre el archivo .env y escribe EXACTAMENTE esto:
+
+   ───────────────────────────────────────────────
+   OPENAI_API_KEY=sk-tu-api-key-aqui
+   ───────────────────────────────────────────────
+
+   ⚠️  IMPORTANTE:
+   - Solo UNA línea
+   - Sin espacios antes o después del =
+   - Reemplaza "sk-tu-api-key-aqui" con tu API key real
+
+📝 PASO 3: Reemplazar con tu API key real
+
+   1. Ve a: https://platform.openai.com/api-keys
+   2. Inicia sesión
+   3. Haz clic en "Create new secret key"
+   4. Copia la API key (empieza con sk-)
+   5. Pégala en tu archivo .env reemplazando "sk-tu-api-key-aqui"
+
+📝 PASO 4: Guardar
+
+   Guarda el archivo (Cmd + S)
+
+✅ VERIFICACIÓN:
+
+   Tu archivo .env debe verse así:
+
+   ───────────────────────────────────────────────
+   OPENAI_API_KEY=sk-proj-abc123def456ghi789...
+   ───────────────────────────────────────────────
+
+   (Tu API key será diferente, pero debe empezar con sk-)
+
+═══════════════════════════════════════════════════════════════
+  LISTO! Ahora puedes usar: npm run dev
+═══════════════════════════════════════════════════════════════
+

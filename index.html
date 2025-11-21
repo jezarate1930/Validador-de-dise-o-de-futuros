@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Validador Futures-aware · UBITS</title>
+    
+    <!-- UBITS Base Styles -->
+    <link rel="stylesheet" href="ubits-colors.css">
+    <link rel="stylesheet" href="ubits-typography.css">
+    <link rel="stylesheet" href="fontawesome-icons.css">
+    
+    <!-- UBITS Components -->
+    <link rel="stylesheet" href="components/input.css">
+    <link rel="stylesheet" href="components/button.css">
+    <link rel="stylesheet" href="components/alert.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <!-- Scripts -->
+    <script src="components/input.js?v=33" defer></script>
+    <script src="components/alert.js?v=33" defer></script>
+    <script src="js/rules.js?v=33" defer></script>
+    <script src="js/renderer.js?v=33" defer></script>
+    <script src="js/app.js?v=33" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <!-- Main Content -->
+      <main class="layout">
+        <!-- Welcome Section (Left) -->
+        <section class="welcome">
+          <div class="decorative-elements"></div>
+          <div class="decorative-box decorative-box--top-right"></div>
+          <div class="decorative-box decorative-box--bottom-left"></div>
+          <div class="welcome__content">
+            <h1 class="ubits-heading-h1 welcome__title">
+              <span class="welcome__title-icon"></span>
+              <span>Valida ideas con <span class="highlight">Diseño de Futuros</span></span>
+            </h1>
+            <div class="welcome__description">
+              <p class="welcome__description-intro">
+                Esta herramienta te ayuda a entender cómo tu idea funcionaría en distintos escenarios futuros y qué deberías hacer en cada uno.
+              </p>
+              <ul class="welcome__description-list">
+                <li>Generamos 3 escenarios contrastantes: <strong>Growth</strong>, <strong>Transformation</strong> y <strong>Discipline</strong>.</li>
+                <li>Cada escenario incluye recomendaciones concretas para mejorar tu toma de decisiones.</li>
+                <li>Prompts de ejecución listos para usar en nuestro <a href="https://template-ubits.netlify.app/guia-prompts.html" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: underline; font-weight: 600;">Playground</a>.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Form Section (Right) -->
+        <form id="idea-form" class="card form">
+          <section class="form__group">
+            <h2 class="ubits-heading-h2">Información base</h2>
+            <p class="form__description">Completa estos campos para generar la validación de tu idea en los diferentes escenarios futuros.</p>
+            
+            <div class="form-fields">
+              <div id="input-contexto-container"></div>
+              <div id="input-usuario-container"></div>
+              <div id="input-idea-container"></div>
+            </div>
+          </section>
+
+          <section class="form__footer">
+            <div id="alert-container"></div>
+            <div class="form__footer-actions">
+              <button type="submit" class="ubits-button ubits-button--primary ubits-button--md">
+                <span>Validar ideas</span>
+                <i class="far fa-arrow-right"></i>
+              </button>
+              <div class="loader" id="loader" aria-hidden="true"></div>
+            </div>
+          </section>
+        </form>
+      </main>
+
+      <!-- Results Section (Below) -->
+      <section id="results-panel" class="results results--empty">
+        <header class="results__header">
+          <h2 class="ubits-heading-h2">Resultados</h2>
+          <p class="ubits-body-sm-regular results__subtitle">
+            Generamos 3 escenarios contrastantes para tu idea: <strong>Growth</strong> (futuro probable basado en tendencias actuales, 6-12 meses), <strong>Transformation</strong> (señales positivas aceleradas, 12-24 meses) y <strong>Discipline</strong> (restricciones significativas, 12-18 meses). Cada escenario incluye recomendaciones concretas y un prompt listo para copiar y usar directamente en el Playground de Cursor.
+          </p>
+        </header>
+
+        <div id="prompts-output" class="prompts"></div>
+      </section>
+    </div>
+  </body>
+</html>

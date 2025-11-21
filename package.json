@@ -1,0 +1,21 @@
+{
+  "name": "validador-diseno-futuros",
+  "version": "1.0.0",
+  "description": "Validador de ideas usando Diseño de Futuros para UBITS",
+  "scripts": {
+    "dev": "NETLIFY_FUNCTIONS_TIMEOUT=60 netlify dev",
+    "dev:open": "NETLIFY_FUNCTIONS_TIMEOUT=60 netlify dev --open",
+    "start": "NETLIFY_FUNCTIONS_TIMEOUT=60 netlify dev"
+  },
+  "keywords": [
+    "futures-design",
+    "product-validation",
+    "ubits"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
+
